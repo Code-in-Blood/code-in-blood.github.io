@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found · Code in Blood</title>
+<meta name="robots" content="noindex">
+<script>
+// The course's address has capital letters. Send other spellings of it there.
+const rest = location.pathname.match(/^\/tutorial-in-blood(\/.*)?$/i);
+if (rest && !location.pathname.startsWith('/Tutorial-in-Blood')) {
+  location.replace('/Tutorial-in-Blood' + (rest[1] || '/') + location.search + location.hash);
+}
+</script>
+<style>:root{color-scheme:light dark}body{max-width:40rem;margin:3rem auto;padding:0 1.25rem;font:1.125rem/1.6 Georgia,serif;background:light-dark(#fffdfc,#171314);color:light-dark(#231b1c,#ece4e3)}a{color:light-dark(#a00f26,#ff98a4)}</style>
+</head>
+<body>
+<main>
+<h1>There is no page here</h1>
+<p>You may be looking for the course, <a href="/Tutorial-in-Blood/">Tutorial in Blood</a>.</p>
+</main>
+</body>
+</html>
